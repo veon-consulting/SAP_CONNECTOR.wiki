@@ -19,3 +19,4 @@ The following picture shows the various SAP versions in the market.
 It is one of the basic steps to understand which SAP version you are working on. This not only helps you evaluation your SAP integration options, but also enables you to understand what it has provided by default.  
 
 ### Data sensitivity 
+Another important aspect to consider is the nature of data which is being shared. Sometimes this could be sensitive information like Personnel information or Credit card details. Extra layer of encryption may be needed during data exchange. 
