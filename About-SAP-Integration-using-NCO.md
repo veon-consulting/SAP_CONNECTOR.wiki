@@ -1,0 +1,1 @@
+Integrating applications is one of the key ingredients for success. SAP is one of the most powerful applications in the world. 
